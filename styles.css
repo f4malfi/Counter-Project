@@ -1,0 +1,47 @@
+body {
+    background-color:black;
+    font-family:Arial, Helvetica, sans-serif, sans-serif
+}
+
+#numberCounter {
+    text-align:center;
+    padding:75px;
+    margin:1px;
+}
+
+#numberChange {
+    font-size:100px;
+    font-weight:500;
+    color:white;
+    margin-bottom:1px;
+}
+
+#buttons {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+}
+
+.buttonMods {
+    background-color:rgb(123, 192, 212);
+    padding:10px 30px;
+    box-shadow: 500px;
+    font-weight: bold;
+    font-size:20px;
+    transition:.5s;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#resetButton:hover {
+    background-color:red;
+}
+
+#increaseButton:hover{
+    background-color:rgb(46, 177, 46);
+}
+
+#decreaseButton:hover{
+    background-color:coral;
+}
